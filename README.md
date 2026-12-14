@@ -204,7 +204,7 @@ Settings → 左边 Pages → Source 选 Deploy from a branch → 分支选 `mai
 
 仓库页面顶部点 Actions → 左边选「9点前」→ 右边点 Run workflow。
 
-之后每天早上 8:30 它自己开始跑，9 点前出新的一份，你不用管。
+之后每天早上 7:30 它自己开始跑，9 点前出新的一份，你不用管。
 
 两件事要知道：
 

@@ -23,12 +23,15 @@ import urllib.error
 import urllib.request
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import yaml
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "candidates"
 OUT = ROOT / "out"
+
+BJ = ZoneInfo("Asia/Shanghai")   # 日期一律按北京时间算，GitHub 的机器是 UTC 时区
 
 MAX_TITLES = 300          # 一次最多喂多少条标题给 AI，太多没必要
 SHORTLIST = 10            # 第一遍挑出几条备选
@@ -183,7 +186,7 @@ def stage_two(cfg, shortlist):
     """第二遍：给摘要，写成稿。贵一点，但只有十来条。"""
     role, situation, care, _ = identity(cfg)
     n = int(cfg.get("每天条数") or 3)
-    today = datetime.now().strftime("%Y年%m月%d日")
+    today = datetime.now(BJ).strftime("%Y年%m月%d日")
 
     blocks = []
     for i, (it, reason) in enumerate(shortlist, 1):
@@ -252,7 +255,7 @@ def main():
     if "--date" in sys.argv:
         date = sys.argv[sys.argv.index("--date") + 1]
     if not date:
-        date = datetime.now().strftime("%Y-%m-%d")
+        date = datetime.now(BJ).strftime("%Y-%m-%d")
 
     src = DATA / f"{date}.json"
     if not src.exists():
@@ -290,7 +293,7 @@ def main():
         sys.exit("AI 没有写出任何条目。看看是不是候选质量太差，或者关注方向写得太窄。")
 
     OUT.mkdir(parents=True, exist_ok=True)
-    stamp = datetime.now().strftime("%Y-%m-%d %H:%M")
+    stamp = datetime.now(BJ).strftime("%Y-%m-%d %H:%M")
     final = {
         "date": date,
         "岗位": cfg.get("岗位"),

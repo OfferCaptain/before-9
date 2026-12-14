@@ -24,11 +24,14 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import yaml
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "candidates"
+
+BJ = ZoneInfo("Asia/Shanghai")   # 日期一律按北京时间算，GitHub 的机器是 UTC 时区
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
       "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
@@ -266,7 +269,7 @@ def main():
             pool.append(it)
     pool.sort(key=lambda x: x["published"], reverse=True)
 
-    stamp = now.astimezone().strftime("%Y-%m-%d")
+    stamp = now.astimezone(BJ).strftime("%Y-%m-%d")
     payload = {
         "generated_at": now.astimezone().isoformat(),
         "date": stamp,
@@ -299,7 +302,7 @@ def main():
             continue
         lines.append(f"## {labels[cat]}（{len(sub)}）")
         for it in sub:
-            hhmm = datetime.fromisoformat(it["published"]).astimezone().strftime("%m-%d %H:%M")
+            hhmm = datetime.fromisoformat(it["published"]).astimezone(BJ).strftime("%m-%d %H:%M")
             lines.append(f"- {hhmm}｜{it['source']}｜{it['title']}")
         lines.append("")
     write_atomic(DATA / f"{stamp}-headlines.md", "\n".join(lines))

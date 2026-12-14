@@ -15,9 +15,12 @@ import json
 import sys
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "out"
+
+BJ = ZoneInfo("Asia/Shanghai")
 
 CSS = """
 :root {
@@ -196,7 +199,7 @@ def main():
     if "--date" in sys.argv:
         date = sys.argv[sys.argv.index("--date") + 1]
     if not date:
-        date = datetime.now().strftime("%Y-%m-%d")
+        date = datetime.now(BJ).strftime("%Y-%m-%d")
 
     src = OUT / f"{date}.json"
     if not src.exists():
