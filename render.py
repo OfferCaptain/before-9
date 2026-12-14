@@ -88,6 +88,16 @@ h2 .num {
 .src { margin-top: 12px; font-size: 14px; }
 .src a { color: var(--accent); text-decoration: none; }
 .src a:hover { text-decoration: underline; }
+.action {
+  margin-top: 8px;
+  padding: 20px 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  font-size: 15px;
+}
+.action .label { color: var(--accent); }
 footer {
   margin-top: 60px;
   padding-top: 24px;
@@ -125,6 +135,10 @@ def render_html(data):
 <p class="src"><a href="{link}" target="_blank" rel="noopener">{src_name} ↗</a></p>
 </article>""")
 
+    action = data.get("今天能动的一步") or ""
+    action_html = (f'<div class="action"><span class="label">今天能动的一步</span>'
+                   f'{esc(action)}</div>') if action else ""
+
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -141,6 +155,7 @@ def render_html(data):
 {f'<div class="summary">{esc(data["总览"])}</div>' if data.get("总览") else ''}
 </header>
 {''.join(parts)}
+{action_html}
 <footer>
 每天自动更新。内容由 AI 从公开新闻源筛选整理，事实以原文链接为准。
 </footer>
@@ -169,6 +184,9 @@ def render_md(data):
         name = e.get("来源名称") or "来源"
         link = e.get("链接") or ""
         lines += [f"[{name}]({link})", "", "---", ""]
+
+    if data.get("今天能动的一步"):
+        lines += [f"**今天能动的一步**：{data['今天能动的一步']}", ""]
 
     return "\n".join(lines)
 
