@@ -1,0 +1,75 @@
+# 新闻源清单
+#
+# 一行一个，格式：名称 | 地址
+# 中间那个竖线别删，前后各留一个空格。
+#
+# 想加自己的源，先找到那个网站的 RSS 地址（通常在网页底部，或者网址后面加 /feed），
+# 照格式加一行就行。加完保存，下次跑就生效。
+#
+# 某个源挂了不影响整体，跑完会告诉你哪个失效了，删掉或换掉即可。
+
+
+中文:
+  - 量子位 | https://www.qbitai.com/feed
+  - 机器之心 | https://www.jiqizhixin.com/rss
+  - 36氪 | https://36kr.com/feed
+  - InfoQ中文 | https://www.infoq.cn/feed
+  - 虎嗅 | https://www.huxiu.com/rss/0.xml
+  - 少数派 | https://sspai.com/feed
+  - 爱范儿 | https://www.ifanr.com/feed
+  - 极客公园 | https://www.geekpark.net/rss
+  - 钛媒体 | https://www.tmtpost.com/rss
+  - 品玩 | https://www.pingwest.com/feed
+  - 雷峰网 | https://www.leiphone.com/feed
+  - Solidot | https://www.solidot.org/index.rss
+  - 界面新闻 | https://a.jiemian.com/index.php?m=rss
+  - 华尔街见闻 | https://dedicated.wallstreetcn.com/rss.xml
+  - 新浪科技 | http://rss.sina.com.cn/tech/rollnews.xml
+
+
+英文:
+  - The Verge | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+  - TechCrunch | https://techcrunch.com/category/artificial-intelligence/feed/
+  - Ars Technica | https://feeds.arstechnica.com/arstechnica/index
+  - Wired | https://www.wired.com/feed/rss
+  - MIT科技评论 | https://www.technologyreview.com/feed/
+  - The Decoder | https://the-decoder.com/feed/
+  - VentureBeat | https://venturebeat.com/category/ai/feed/
+  - MarkTechPost | https://www.marktechpost.com/feed/
+  - Analytics India | https://analyticsindiamag.com/feed/
+  - IEEE Spectrum | https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss
+  - CNBC科技 | https://www.cnbc.com/id/19854910/device/rss/rss.html
+  - Techmeme | https://www.techmeme.com/feed.xml
+  - Rest of World | https://restofworld.org/feed/latest/
+  - TLDR AI | https://tldr.tech/api/rss/ai
+
+
+官方:
+  - OpenAI | https://openai.com/news/rss.xml
+  - DeepMind | https://deepmind.google/blog/rss.xml
+  - 谷歌AI | https://blog.google/technology/ai/rss/
+  - 英伟达 | https://blogs.nvidia.com/feed/
+  - HuggingFace | https://huggingface.co/blog/feed.xml
+  - GitHub博客 | https://github.blog/feed/
+  - 微软研究院 | https://www.microsoft.com/en-us/research/feed/
+  - AWS机器学习 | https://aws.amazon.com/blogs/machine-learning/feed/
+
+
+社区:
+  - Hacker News | https://hnrss.org/frontpage
+  - Simon Willison | https://simonwillison.net/atom/everything/
+  - Lobsters | https://lobste.rs/rss
+
+
+研究:
+  - arXiv cs.AI | https://rss.arxiv.org/rss/cs.AI
+  - arXiv cs.CL | https://rss.arxiv.org/rss/cs.CL
+  - Import AI | https://importai.substack.com/feed
+
+
+# 单源条数上限：论文和财经媒体一天灌几百条，会把候选池淹掉。
+# 只留最新的少量，够看趋势即可。没写在这里的源不限制。
+单源上限:
+  arXiv cs.AI: 12
+  arXiv cs.CL: 8
+  华尔街见闻: 30
