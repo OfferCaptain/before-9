@@ -6,7 +6,7 @@ name: 9点前
 
 on:
   schedule:
-    - cron: "30 23 * * *"      # UTC 23:30 = 北京时间 07:30
+    - cron: "30 0 * * *"      # UTC 00:30 = 北京时间 08:30
   workflow_dispatch:           # 这一行就是那个手动按钮
 
 permissions:
