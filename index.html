@@ -102,31 +102,31 @@ footer {
 <header>
 <h1>9点前</h1>
 <div class="date">2026-12-15｜写给AI 产品经理</div>
-<div class="summary">今天三个信号都落在 Agent 产品的可交付边界上：Google 把个人 Agent 推到跨应用取数、打电话和支付，豆包手机却下线系统级智能体服务；同时企业 Token 用量增长而单价大跌，账单几乎不变。你在规划路线时要把能力接入、平台依赖和计费成本放在同一张表里判断。</div>
+<div class="summary">今天三条共同指向：AI agent 正从能力演示进入平台准入、支付授权和成本定价的约束区。你的路线判断需要同时看监管边界、事务授权和单位经济性。</div>
 </header>
 <article>
-<h2><span class="num">01</span>Gemini个人Agent可跨应用取数并支付</h2>
-<p class="why block">为什么选它：这条直接改变个人 Agent 的取数、外呼和支付能力边界，会迫使你重做权限与验收设计。</p>
-<div class="block"><span class="label">发生了什么</span>Google 在上一周企业版公告之后，推出面向个人使用的 Gemini Agent。该 Agent 可从 Google 应用拉取信息，在美国拨打电话，并通过 Google Pay 购买。它在美国、澳大利亚、加拿大、韩国上线。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你如果规划跨应用 Agent，不能只画一个入口，要把每个 Google 应用的数据读取范围、电话外呼场景和 Google Pay 支付授权拆成可配置能力，并默认要求用户确认。产品验收要新增权限清单、支付二次确认、操作审计和失败回滚，尤其要覆盖美国、澳大利亚、加拿大、韩国四地的上线差异。团队配置上要提前拉进隐私/合规、支付风控和工具适配角色，不然功能只能停在演示。你要先决定哪些能力开放给个人用户、哪些只给企业版，避免同一套 Agent 同时承担取数、外呼和扣款风险。</div>
-<div class="block"><span class="label">盯什么</span>盯 Google 后续公布的支持应用清单、电话外呼可用范围与 Google Pay 授权细则；看微软、苹果或 OpenAI 是否跟进个人 Agent 的跨应用取数与支付能力。</div>
-<p class="src"><a href="https://www.techmeme.com/261214/p32#a261214p32" target="_blank" rel="noopener">Techmeme ↗</a></p>
+<h2><span class="num">01</span>英国CMA令WhatsApp保留竞品AI代理</h2>
+<p class="why block">为什么选它：监管直接规定第三方AI代理在WhatsApp的去留，决定平台分发与合规边界。</p>
+<div class="block"><span class="label">发生了什么</span>英国竞争监管机构周一表示，已对Meta下达临时命令，要求其在WhatsApp上保留竞品AI代理。该机构同时调查Meta是否在WhatsApp上偏袒自家AI工具。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>如果你规划依赖WhatsApp分发的AI代理，现在就要准备平台准入与互操作方案，而不是只做自家入口。你的产品需要支持第三方AI代理的接入或展示，或至少设计用户切换与降级路径。合规评审要新增“是否优待自有AI”的检查项。团队里要明确谁负责平台合作与监管沟通。</div>
+<div class="block"><span class="label">盯什么</span>看CMA调查是否转为正式裁决，以及Meta是否调整WhatsApp上AI代理的接入规则或提出上诉。</div>
+<p class="src"><a href="https://www.techmeme.com/261214/p41#a261214p41" target="_blank" rel="noopener">Techmeme ↗</a></p>
 </article><article>
-<h2><span class="num">02</span>企业AI用量增89%，单Token价跌47%</h2>
-<p class="why block">为什么选它：这条给出用量、单价和账单同时变化的具体数字，直接影响 AI 功能定价与成本假设。</p>
-<div class="block"><span class="label">发生了什么</span>Citadel Securities 宏观策略主管 Frank Flight 在报告中援引企业支付平台 Ramp 的消费数据：今年7月底至11月初，企业购买的 AI Token 数量增长89%，每 Token 价格同期下跌47%，总账单几乎纹丝未动。Silicon Data 的 Token 价格指数自6月初以来已累计下跌71%。报告称当前局面更像竞争引发的价格崩塌，而不是需求退潮。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你在做 AI 功能定价和成本测算时，不能再按“用量涨、账单涨”的线性假设做预算；要把 Token 单价下跌47%、价格指数下跌71%放进敏感性测算。你手上的产品要能按模型单价变化调整套餐额度、预算上限和成本告警，否则毛利率会被动下滑。面向客户的计费说明要解释为什么使用量增长但账单可能不变，销售报价也要能切换按 Token、按任务或按席位的口径。团队里需要有人持续维护单位成本和模型路由策略，不要等财务月底来追问。</div>
-<div class="block"><span class="label">盯什么</span>盯 Ramp 和 Silicon Data 下一期 Token 价格与企业 AI 账单数据；看主流模型厂商会不会继续降价或调整 Token 计费单位。</div>
+<h2><span class="num">02</span>企业AI用量增89%但账单几乎未动</h2>
+<p class="why block">为什么选它：Token量增价跌而账单不动，直接动摇AI功能按用量变现的假设。</p>
+<div class="block"><span class="label">发生了什么</span>Citadel Securities报告援引Ramp数据称，今年7月底至11月初，企业购买AI Token数量增长89%，同期每Token价格下跌47%，总账单几乎未动。Silicon Data的Token价格指数自6月初以来累计下跌71%。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你现有的AI功能定价若假设“用量增长带动收入”，要拆开Token成本、售价与套餐限额重算毛利。产品上要把模型档位、用量提醒和成本上限做成可调，避免收入不随用量增长。商业化团队需要准备按结果计费或分层套餐的备选。团队配置上要有能持续看Token成本的人。</div>
+<div class="block"><span class="label">盯什么</span>看Ramp后续数据是否继续显示Token量增价跌，以及主要模型厂商是否公布新一轮API降价或套餐改价。</div>
 <p class="src"><a href="https://wallstreetcn.com/articles/3788035" target="_blank" rel="noopener">华尔街见闻 ↗</a></p>
 </article><article>
-<h2><span class="num">03</span>豆包手机下线系统级智能体服务</h2>
-<p class="why block">为什么选它：这条展示系统级手机 Agent 功能可以被实际下线，直接关系到平台依赖与降级方案。</p>
-<div class="block"><span class="label">发生了什么</span>12月14日，豆包手机助手团队发布公告称，因功能调整，将于当日22时下线系统级智能体服务，包括图形界面智能体等功能。此次涉及努比亚M153、努比亚NaviX Ultra两款机型，上述机型上的豆包App及语音助手等功能仍正常使用。2025年12月1日，字节跳动发布豆包手机助手技术预览版，并与中兴通讯合作推出首款体验机型努比亚M153。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你的产品如果依赖手机系统级智能体或图形界面自动化，必须把它当成可被下线的外部依赖：核心流程保留 App 内接口或语音助手降级路径，验收清单加入功能开关、机型白名单和下线公告流程。与手机厂商合作的功能，要在路线图和合同里写清权限范围、支持机型和退出机制，避免单机型适配吃掉团队产能。团队配置上要补厂商适配、线上运营和用户沟通角色，功能下线时能按机型通知并引导替代操作。你要先盘点现有功能里哪些是“系统级能力不可用就断”的，再决定是否继续投入。</div>
-<div class="block"><span class="label">盯什么</span>盯豆包手机助手是否公布功能调整原因、恢复时间或替代方案；看努比亚是否推送系统更新或公布后续合作机型。</div>
-<p class="src"><a href="https://wallstreetcn.com/articles/3788038" target="_blank" rel="noopener">华尔街见闻 ↗</a></p>
+<h2><span class="num">03</span>Gemini个人agent可代打电话和购买</h2>
+<p class="why block">为什么选它：个人agent已可代打电话并用Google Pay购买，事务授权和支付边界落到产品层。</p>
+<div class="block"><span class="label">发生了什么</span>Google推出面向个人使用的Gemini agent，可拉取Google应用中的信息、在美国代打电话并用Google Pay购买。该agent在美国、澳大利亚、加拿大、韩国推出，此前一周Google刚有企业公告。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>如果你的路线包含代打电话或代支付，必须把授权范围、二次确认和失败回滚写进PRD。产品要按国家做功能开关，因为摘要只提到美国、澳大利亚、加拿大和韩国推出。支付动作要设计用户确认与交易记录，外呼要设计告知和频控。团队配置上要拉支付合规和风控参与验收。</div>
+<div class="block"><span class="label">盯什么</span>看Google是否公布支持商户清单、支付争议责任和更多上线国家，以及竞品是否跟进代打电话或代支付。</div>
+<p class="src"><a href="https://www.techmeme.com/261214/p32#a261214p32" target="_blank" rel="noopener">Techmeme ↗</a></p>
 </article>
-
+<div class="action"><span class="label">今天能动的一步</span>在PRD把“agent自动完成”改为“高风险动作需用户确认”，列出支付和外呼。</div>
 <footer>
 每天自动更新。内容由 AI 从公开新闻源筛选整理，事实以原文链接为准。
 </footer>
