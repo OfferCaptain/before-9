@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>9点前｜2026-12-15</title>
+<title>9点前｜2026-12-16</title>
 <style>
 :root {
   --bg: #fbfbfa;
@@ -101,32 +101,32 @@ footer {
 <main>
 <header>
 <h1>9点前</h1>
-<div class="date">2026-12-15｜写给AI 产品经理</div>
-<div class="summary">今天三条共同指向：AI agent 正从能力演示进入平台准入、支付授权和成本定价的约束区。你的路线判断需要同时看监管边界、事务授权和单位经济性。</div>
+<div class="date">2026-12-16｜写给AI 产品经理</div>
+<div class="summary">监管开始给AI的人事决策划出人类复核边界，算力供给与模型路由则在改变企业AI的成本和交付方式。这几条都要求你把合规审批、算力替代和成本分层前置到产品设计里。</div>
 </header>
 <article>
-<h2><span class="num">01</span>英国CMA令WhatsApp保留竞品AI代理</h2>
-<p class="why block">为什么选它：监管直接规定第三方AI代理在WhatsApp的去留，决定平台分发与合规边界。</p>
-<div class="block"><span class="label">发生了什么</span>英国竞争监管机构周一表示，已对Meta下达临时命令，要求其在WhatsApp上保留竞品AI代理。该机构同时调查Meta是否在WhatsApp上偏袒自家AI工具。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>如果你规划依赖WhatsApp分发的AI代理，现在就要准备平台准入与互操作方案，而不是只做自家入口。你的产品需要支持第三方AI代理的接入或展示，或至少设计用户切换与降级路径。合规评审要新增“是否优待自有AI”的检查项。团队里要明确谁负责平台合作与监管沟通。</div>
-<div class="block"><span class="label">盯什么</span>看CMA调查是否转为正式裁决，以及Meta是否调整WhatsApp上AI代理的接入规则或提出上诉。</div>
-<p class="src"><a href="https://www.techmeme.com/261214/p41#a261214p41" target="_blank" rel="noopener">Techmeme ↗</a></p>
+<h2><span class="num">01</span>欧盟拟禁AI直接作出解雇决定</h2>
+<p class="why block">为什么选它：这条直接决定HR类AI功能哪些决策不能让模型自动执行，属于必须重设的合规边界。</p>
+<div class="block"><span class="label">发生了什么</span>欧盟委员会当地时间周二公布《优质就业法案》，媒体获得的草案拟禁止算法管理系统直接作出解雇决定，并要求终止劳动合同等重大雇佣决策必须由人类作出。草案还限制企业采集和使用员工大脑数据，并计划在全部27个成员国推行离线权。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你如果做员工绩效、人事管理或解雇相关的AI功能，就不能把解雇、终止合同这类动作交给模型自动执行；这些决策必须在产品里有人工确认节点。你要把审批理由、操作记录和人工复核入口做成默认能力，而不是只在后台日志里留痕。还要梳理哪些功能读取员工数据、行为数据或大脑数据，把被禁止的采集项从需求里去掉，并为27个成员国的离线权调整消息推送和待办提醒。这些改动会直接影响你的功能范围、验收用例和上线地区。</div>
+<div class="block"><span class="label">盯什么</span>看欧盟委员会是否正式公布最终法案、27国离线权条款是否保留，以及工会要求推迟后文本会不会改。</div>
+<p class="src"><a href="https://wallstreetcn.com/articles/3788178" target="_blank" rel="noopener">华尔街见闻 ↗</a></p>
 </article><article>
-<h2><span class="num">02</span>企业AI用量增89%但账单几乎未动</h2>
-<p class="why block">为什么选它：Token量增价跌而账单不动，直接动摇AI功能按用量变现的假设。</p>
-<div class="block"><span class="label">发生了什么</span>Citadel Securities报告援引Ramp数据称，今年7月底至11月初，企业购买AI Token数量增长89%，同期每Token价格下跌47%，总账单几乎未动。Silicon Data的Token价格指数自6月初以来累计下跌71%。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你现有的AI功能定价若假设“用量增长带动收入”，要拆开Token成本、售价与套餐限额重算毛利。产品上要把模型档位、用量提醒和成本上限做成可调，避免收入不随用量增长。商业化团队需要准备按结果计费或分层套餐的备选。团队配置上要有能持续看Token成本的人。</div>
-<div class="block"><span class="label">盯什么</span>看Ramp后续数据是否继续显示Token量增价跌，以及主要模型厂商是否公布新一轮API降价或套餐改价。</div>
-<p class="src"><a href="https://wallstreetcn.com/articles/3788035" target="_blank" rel="noopener">华尔街见闻 ↗</a></p>
+<h2><span class="num">02</span>Claude企业版上线自动模型路由</h2>
+<p class="why block">为什么选它：模型选择从固定配置变成自动路由，直接影响企业AI功能的成本、SLA和套餐设计。</p>
+<div class="block"><span class="label">发生了什么</span>Claude Enterprise客户现在可以让自动路由器为每次对话选择由哪个模型处理。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你设计企业AI功能时，不能再假设所有请求都跑同一个模型，要把任务按风险、复杂度和延迟要求分层，交给路由选择。产品套餐和销售材料要能说明哪些请求走轻量模型、哪些走高能力模型，避免客户按单一模型的质量和成本验收。你还要给路由结果做日志、评测集和失败回退，否则一旦自动选错模型，用户侧只会看到一个不可解释的质量波动。</div>
+<div class="block"><span class="label">盯什么</span>看Anthropic是否公布路由准确率、成本节省数据或客户可配置开关，其他企业AI平台会不会跟进自动路由。</div>
+<p class="src"><a href="https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/" target="_blank" rel="noopener">The Decoder ↗</a></p>
 </article><article>
-<h2><span class="num">03</span>Gemini个人agent可代打电话和购买</h2>
-<p class="why block">为什么选它：个人agent已可代打电话并用Google Pay购买，事务授权和支付边界落到产品层。</p>
-<div class="block"><span class="label">发生了什么</span>Google推出面向个人使用的Gemini agent，可拉取Google应用中的信息、在美国代打电话并用Google Pay购买。该agent在美国、澳大利亚、加拿大、韩国推出，此前一周Google刚有企业公告。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>如果你的路线包含代打电话或代支付，必须把授权范围、二次确认和失败回滚写进PRD。产品要按国家做功能开关，因为摘要只提到美国、澳大利亚、加拿大和韩国推出。支付动作要设计用户确认与交易记录，外呼要设计告知和频控。团队配置上要拉支付合规和风控参与验收。</div>
-<div class="block"><span class="label">盯什么</span>看Google是否公布支持商户清单、支付争议责任和更多上线国家，以及竞品是否跟进代打电话或代支付。</div>
-<p class="src"><a href="https://www.techmeme.com/261214/p32#a261214p32" target="_blank" rel="noopener">Techmeme ↗</a></p>
+<h2><span class="num">03</span>英伟达停止对华出货多款合规AI芯片</h2>
+<p class="why block">为什么选它：算力供给突变会传导到产品交付、并发上限和推理成本，是能力边界和路线规划的一手信号。</p>
+<div class="block"><span class="label">发生了什么</span>英伟达已停止向中国出货多款AI芯片，这些芯片符合美国出口规则。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>如果你的AI功能依赖中国境内采购或部署这类芯片，你要先确认当前推理服务跑在哪些算力上，断供会打到哪条产品线。产品路线里要把并发上限、响应速度和上线时间从固定承诺改成有弹性的方案，并准备替代算力、降级模型或排队策略。客户沟通和定价也要重新算，避免按原算力成本承诺长期SLA。</div>
+<div class="block"><span class="label">盯什么</span>看英伟达是否恢复出货或公布受影响芯片清单，国内云厂商会不会发布替代算力方案。</div>
+<p class="src"><a href="https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/" target="_blank" rel="noopener">The Decoder ↗</a></p>
 </article>
-<div class="action"><span class="label">今天能动的一步</span>在PRD把“agent自动完成”改为“高风险动作需用户确认”，列出支付和外呼。</div>
+<div class="action"><span class="label">今天能动的一步</span>今天找工程确认推理芯片来源，并给模型路由加成本日志。</div>
 <footer>
 每天自动更新。内容由 AI 从公开新闻源筛选整理，事实以原文链接为准。
 </footer>
