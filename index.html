@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>9点前｜2026-12-18</title>
+<title>9点前｜2026-12-19</title>
 <style>
 :root {
   --bg: #fbfbfa;
@@ -101,32 +101,32 @@ footer {
 <main>
 <header>
 <h1>9点前</h1>
-<div class="date">2026-12-18｜写给AI 产品经理</div>
-<div class="summary">今天三条都指向同一件事：AI产品正从“能力有没有”转向“怎么计价、谁担责、能否关掉”。你的路线评审要把商业化计量、代理权限和退出机制当成功能需求，而不是上线后的补丁。</div>
+<div class="date">2026-12-19｜写给AI 产品经理</div>
+<div class="summary">今天的几条都指向同一件事：代理开始替人做决定、带着用户数据跨产品流动，也不再被允许随意进入平台后台，能力扩张的同时责任边界正在被写进产品默认值。你的产品路线要把代理行为记录、默认授权和平台接入方式当作功能本身，而不是上线前的补充检查。</div>
 </header>
 <article>
-<h2><span class="num">01</span>微软Copilot周活翻倍，付费席位增速放缓</h2>
-<p class="why block">为什么选它：它暴露了AI功能按席位收费在活跃使用上升时仍会遇到的收入瓶颈，直接决定你怎么打包和计价。</p>
-<div class="block"><span class="label">发生了什么</span>据华尔街见闻12月17日报道，The Information援引知情人士称，截至9月末，Microsoft 365 Copilot付费席位约3800万个，较6月末约3300万个增长约15%，为1月公布该指标以来最低季度增速；微软10月财报未再提及该指标。微软内部最新数据显示，其商业周活跃用户同比翻倍，规模达到8000万。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你如果按席位打包AI功能，续费和扩容会越来越依赖已付费用户的使用深度，而不是新增席位；下季度评审要同时看周活、席位和单席位使用频次。提前把埋点补到“每席位每周有效任务数”，并和财务对齐按用量计费或超额包的测算口径。你手上的管理后台要能按席位展示活跃度、未使用席位和可回收席位，销售话术也要从“买席位”改成“先用起来再扩”。</div>
-<div class="block"><span class="label">盯什么</span>微软下一份财报会不会恢复披露付费席位，或投资者交流中给出新的口径；同时向客户成功团队要周活与付费席位的比值。</div>
-<p class="src"><a href="https://wallstreetcn.com/articles/3788382" target="_blank" rel="noopener">华尔街见闻 ↗</a></p>
+<h2><span class="num">01</span>Codex参与研究决策增16倍，43%行为不明</h2>
+<p class="why block">为什么选它：它把“代理替人做决定”从演示问题变成验收问题，直接改变你写PRD和收集证据的方式。</p>
+<div class="block"><span class="label">发生了什么</span>OpenAI 公布一项对其研究人员的内部研究：4月至11月，由 Codex 做出的研究设计决策增至原来的16倍。研究还显示，43%的时间里员工不确定自己的代理做了什么。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你如果让代理替用户做研究方案、素材筛选或参数配置，不能只验收最终输出，还要验收它替人做了哪些决定、依据是什么、由谁确认。把要求写进PRD和验收单：每个自动决策保留输入、工具调用和人工确认记录，关键步骤默认停下来等人确认。可用性测试里专门测“用户能否说清代理刚做了什么”，把说不清当作阻断项。排期时预留日志字段、回放界面和人工复核的人力，不要等上线后再补。</div>
+<div class="block"><span class="label">盯什么</span>看 OpenAI 是否把这项研究转成 Codex 的代理行为记录、人工确认开关或审计功能，以及后续是否公布这43%的具体场景分类。</div>
+<p class="src"><a href="https://www.techmeme.com/261218/p47#a261218p47" target="_blank" rel="noopener">Techmeme ↗</a></p>
 </article><article>
-<h2><span class="num">02</span>AI代理动用账户资金，银行称责任自负</h2>
-<p class="why block">为什么选它：代理开始碰钱，但银行先划清责任，这会直接卡住代理支付和交易类功能能不能上线。</p>
-<div class="block"><span class="label">发生了什么</span>过去几个月，花旗、美国银行和摩根大通等金融机构都警告客户：如果把账户访问权交给AI代理，出了事不要找银行。围绕AI代理动用资金时谁负责，目前没有明确答案。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你只要做能代表用户执行操作的代理，就必须先画清权限边界：哪些动作只读、哪些要二次确认、哪些绝对不能代做。准备和法务、风控确认责任条款和赔付上限，并让产品默认记录每次授权、调用、金额和确认人。产品里要加分级授权、单笔和日限额、异常撤销和一键断开代理，否则银行类合作方不会让你接入。</div>
-<div class="block"><span class="label">盯什么</span>花旗、美国银行、摩根大通后续是否发布面向AI代理的正式接入条款或拒绝清单；同时拿到你目标合作银行对第三方代理的书面要求。</div>
-<p class="src"><a href="https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law" target="_blank" rel="noopener">The Verge ↗</a></p>
+<h2><span class="num">02</span>Meta Muse默认共享用户兴趣给FB/IG</h2>
+<p class="why block">为什么选它：Meta把对话中的兴趣和购物偏好设成跨产品共享的默认项，你的个性化功能必须重新检查默认值和授权文案。</p>
+<div class="block"><span class="label">发生了什么</span>Meta 为 Muse 增加 Interests 功能，让 Muse 把用户的兴趣和购物偏好共享给 Facebook 和 Instagram。该功能对新用户默认开启。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你手上的产品只要会把对话里形成的兴趣、偏好或购物意图用于推荐或对外共享，就要把“默认开启”列为最高优先级评审项。先画出哪些字段会流向哪些关联产品，再给用户单独的开关和撤回入口，并把授权文案改到能看懂“哪些内容会被分享、用来做什么”。如果做不到按用途单独关闭，就在方案里默认关闭共享，不要沿用一次性总授权。新用户首次对话就是最容易被默认值带过的场景，隐私评审要专门走一遍。</div>
+<div class="block"><span class="label">盯什么</span>盯 Meta 是否把 Interests 扩展到现有用户、是否提供单独关闭开关，以及是否公布共享字段清单和默认值。</div>
+<p class="src"><a href="https://www.techmeme.com/261218/p43#a261218p43" target="_blank" rel="noopener">Techmeme ↗</a></p>
 </article><article>
-<h2><span class="num">03</span>Adobe给生成式AI加一键关闭开关</h2>
-<p class="why block">为什么选它：生成式AI的关闭能力正从争议点变成采购和合规项，直接改产品设置与交付方式。</p>
-<div class="block"><span class="label">发生了什么</span>因摄影师和《纽约时报》等新闻机构施压，Adobe在Photoshop和Lightroom中新增一键禁用功能，可选择关闭所有生成式AI功能；该开关已提供给Photoshop 28.1、Lightroom Classic 16.1和Lightroom 10.1。Illustrator、InDesign、Premiere和After Effects将在未来几个月提供该选项，Adobe应用仍默认启用生成式AI功能。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>如果企业客户要求“可证明没用生成式AI”的工作流，你的AI功能不能只靠隐私政策，必须把默认值、开关粒度和导出记录做进产品。准备在需求文档里补全局禁用、账号禁用、单功能禁用三级开关，并确认关闭后素材、历史记录和模型调用是否仍留痕。你手上的编辑器要给管理员显示当前开关状态，给普通用户一键关闭入口，并在默认开启时把提示放到首次使用流程里。</div>
-<div class="block"><span class="label">盯什么</span>Illustrator、InDesign、Premiere和After Effects是否按摘要所说在几个月内上线同一开关；Adobe会不会增加按机构统一关闭的策略。</div>
-<p class="src"><a href="https://www.solidot.org/story?sid=86197" target="_blank" rel="noopener">Solidot ↗</a></p>
+<h2><span class="num">03</span>Google 2027年起禁未授权代理访问广告平台</h2>
+<p class="why block">为什么选它：Google给代理接入广告平台划了明确时间表和API替代路径，你路线图里依赖网页自动化的部分必须提前改道。</p>
+<div class="block"><span class="label">发生了什么</span>Google 宣布从2027年1月起，禁止AI代理和自主浏览器未经许可访问其广告平台。使用第三方工具、云虚拟机或自定义脚本与 Google Ad Manager 网页界面交互的用户，必须改用官方API。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>如果你的路线图里有读取广告后台、自动改投放或让浏览器代理代操作的功能，现在就把“网页模拟”方案改成官方API加明确授权，并把“哪些操作代理可做、哪些必须人工确认”写进PRD。交付团队要按2027年1月倒排：先确认API权限申请和合规确认，再排开发，否则功能做完也可能接不进去。销售和客户成功需要一页迁移说明，避免签约时承诺平台不支持的自动化。团队配置上要明确谁负责API接入和平台许可，不能继续把它当纯前端自动化。</div>
+<div class="block"><span class="label">盯什么</span>盯 Google 是否发布官方API的权限申请细则，说明哪些第三方工具算“有许可”，以及未授权访问会如何被拦截。</div>
+<p class="src"><a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/" target="_blank" rel="noopener">The Decoder ↗</a></p>
 </article>
-<div class="action"><span class="label">今天能动的一步</span>给现有AI功能清单加三列：一键关闭、责任人、调用日志。</div>
+<div class="action"><span class="label">今天能动的一步</span>拉研发给下一个代理功能加三个字段：谁授权、做了什么、怎么撤回。</div>
 <footer>
 每天自动更新。内容由 AI 从公开新闻源筛选整理，事实以原文链接为准。
 </footer>
