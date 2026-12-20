@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>9点前｜2026-12-19</title>
+<title>9点前｜2026-12-20</title>
 <style>
 :root {
   --bg: #fbfbfa;
@@ -101,32 +101,32 @@ footer {
 <main>
 <header>
 <h1>9点前</h1>
-<div class="date">2026-12-19｜写给AI 产品经理</div>
-<div class="summary">今天的几条都指向同一件事：代理开始替人做决定、带着用户数据跨产品流动，也不再被允许随意进入平台后台，能力扩张的同时责任边界正在被写进产品默认值。你的产品路线要把代理行为记录、默认授权和平台接入方式当作功能本身，而不是上线前的补充检查。</div>
+<div class="date">2026-12-20｜写给AI 产品经理</div>
+<div class="summary">今天的信号共同指向：agentic AI 正在同时改写招聘门槛、电脑控制交互和美国监管议程，产品路线与团队配置要按“可执行、可审计、可控”重画。你先统一团队的 Agent 能力模型、交互权限和合规材料，再决定哪些能力进入路线图。</div>
 </header>
 <article>
-<h2><span class="num">01</span>Codex参与研究决策增16倍，43%行为不明</h2>
-<p class="why block">为什么选它：它把“代理替人做决定”从演示问题变成验收问题，直接改变你写PRD和收集证据的方式。</p>
-<div class="block"><span class="label">发生了什么</span>OpenAI 公布一项对其研究人员的内部研究：4月至11月，由 Codex 做出的研究设计决策增至原来的16倍。研究还显示，43%的时间里员工不确定自己的代理做了什么。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你如果让代理替用户做研究方案、素材筛选或参数配置，不能只验收最终输出，还要验收它替人做了哪些决定、依据是什么、由谁确认。把要求写进PRD和验收单：每个自动决策保留输入、工具调用和人工确认记录，关键步骤默认停下来等人确认。可用性测试里专门测“用户能否说清代理刚做了什么”，把说不清当作阻断项。排期时预留日志字段、回放界面和人工复核的人力，不要等上线后再补。</div>
-<div class="block"><span class="label">盯什么</span>看 OpenAI 是否把这项研究转成 Codex 的代理行为记录、人工确认开关或审计功能，以及后续是否公布这43%的具体场景分类。</div>
-<p class="src"><a href="https://www.techmeme.com/261218/p47#a261218p47" target="_blank" rel="noopener">Techmeme ↗</a></p>
+<h2><span class="num">01</span>美英软件岗提及Agentic AI比例升至12.5%</h2>
+<p class="why block">为什么选它：招聘数据把 agentic AI 从概念变成可量化的岗位要求，直接牵动编制和面试标准。</p>
+<div class="block"><span class="label">发生了什么</span>Indeed 的数据显示，美英软件岗位招聘中提及 agentic AI 的比例从今年1月的约5%升至11月的约12.5%。这类岗位跨行业普遍提供更高薪酬。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你团队的招聘 JD 和面试题要增加 agentic AI 的实操项：任务拆解、工具调用、权限边界和失败恢复，而不是只写“有大模型经验”。岗位编制上先明确哪些流程需要专职 Agent 工程师、哪些由现有后端兼做，再按新标准校准级别和薪酬带。产品侧同步把可自动化的任务链拆出来，标明人工确认点，否则招到人后仍会按传统功能迭代节奏交付。</div>
+<div class="block"><span class="label">盯什么</span>Indeed 下一期是否继续更新该比例，以及你所在公司的招聘系统里是否新增 agentic AI 技能标签。</div>
+<p class="src"><a href="https://www.techmeme.com/261219/p7#a261219p7" target="_blank" rel="noopener">Techmeme ↗</a></p>
 </article><article>
-<h2><span class="num">02</span>Meta Muse默认共享用户兴趣给FB/IG</h2>
-<p class="why block">为什么选它：Meta把对话中的兴趣和购物偏好设成跨产品共享的默认项，你的个性化功能必须重新检查默认值和授权文案。</p>
-<div class="block"><span class="label">发生了什么</span>Meta 为 Muse 增加 Interests 功能，让 Muse 把用户的兴趣和购物偏好共享给 Facebook 和 Instagram。该功能对新用户默认开启。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你手上的产品只要会把对话里形成的兴趣、偏好或购物意图用于推荐或对外共享，就要把“默认开启”列为最高优先级评审项。先画出哪些字段会流向哪些关联产品，再给用户单独的开关和撤回入口，并把授权文案改到能看懂“哪些内容会被分享、用来做什么”。如果做不到按用途单独关闭，就在方案里默认关闭共享，不要沿用一次性总授权。新用户首次对话就是最容易被默认值带过的场景，隐私评审要专门走一遍。</div>
-<div class="block"><span class="label">盯什么</span>盯 Meta 是否把 Interests 扩展到现有用户、是否提供单独关闭开关，以及是否公布共享字段清单和默认值。</div>
-<p class="src"><a href="https://www.techmeme.com/261218/p43#a261218p43" target="_blank" rel="noopener">Techmeme ↗</a></p>
+<h2><span class="num">02</span>OpenAI推出Skydive，可实时视频控电脑</h2>
+<p class="why block">为什么选它：电脑控制从截图步进变成实时视频流，Agent 产品的交互、权限和地区交付范围都要重做。</p>
+<div class="block"><span class="label">发生了什么</span>OpenAI 推出 Skydive，让 ChatGPT 的 macOS 和 Windows 应用获得更快的电脑控制能力。它不再依赖单张屏幕截图，而是处理实时屏幕视频流。发布时，欧洲的 Pro 用户被排除在外。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你的电脑控制类功能不能再按“单步截图+点击”来验收，默认要加入实时视频流下的停止、敏感操作前确认、断流降级和误操作回滚。现有 PRD 需要补上连续画面延迟、长时间运行稳定性、权限边界三组评测项，并明确欧洲 Pro 用户是否在首批范围。若你按 Pro 档售卖自动化能力，地区开关和发布说明要先按 OpenAI 的限制做映射，避免上线当天才发现不可用。</div>
+<div class="block"><span class="label">盯什么</span>OpenAI 何时向欧洲 Pro 用户开放 Skydive，以及是否公布实时视频流的延迟、误操作限额和地区名单。</div>
+<p class="src"><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank" rel="noopener">The Decoder ↗</a></p>
 </article><article>
-<h2><span class="num">03</span>Google 2027年起禁未授权代理访问广告平台</h2>
-<p class="why block">为什么选它：Google给代理接入广告平台划了明确时间表和API替代路径，你路线图里依赖网页自动化的部分必须提前改道。</p>
-<div class="block"><span class="label">发生了什么</span>Google 宣布从2027年1月起，禁止AI代理和自主浏览器未经许可访问其广告平台。使用第三方工具、云虚拟机或自定义脚本与 Google Ad Manager 网页界面交互的用户，必须改用官方API。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>如果你的路线图里有读取广告后台、自动改投放或让浏览器代理代操作的功能，现在就把“网页模拟”方案改成官方API加明确授权，并把“哪些操作代理可做、哪些必须人工确认”写进PRD。交付团队要按2027年1月倒排：先确认API权限申请和合规确认，再排开发，否则功能做完也可能接不进去。销售和客户成功需要一页迁移说明，避免签约时承诺平台不支持的自动化。团队配置上要明确谁负责API接入和平台许可，不能继续把它当纯前端自动化。</div>
-<div class="block"><span class="label">盯什么</span>盯 Google 是否发布官方API的权限申请细则，说明哪些第三方工具算“有许可”，以及未授权访问会如何被拦截。</div>
-<p class="src"><a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/" target="_blank" rel="noopener">The Decoder ↗</a></p>
+<h2><span class="num">03</span>美国AI监管风向转，众议院将办CEO听证</h2>
+<p class="why block">为什么选它：监管从倡议进入路线图和听证安排，产品上线边界与材料清单要提前按立法方向准备。</p>
+<div class="block"><span class="label">发生了什么</span>《华尔街日报》12月19日报道，在民主党掌控众议院和参议院的局面下，OpenAI 与 Anthropic 负责人多年来要求国会立法的呼吁接近得到回应。特朗普在佛罗里达举行的二十国集团峰会期间表示，AI 可能需要一些监管。众议院方面，Hakeem Jeffries 发布本党监管 AI 路线图，Frank Pallone 宣布将举行先进 AI 公司 CEO 听证会，并称大型科技公司自我监管的日子已经结束。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你在排下季度路线图时，要把“可能受监管的生成式功能”单独列出，并给每个功能补上数据来源、模型局限、人工复核和日志留存说明。PRD 的上线门槛里要加入法务与合规评审节点，而不是发布后再补材料。若产品面向美国用户，先准备可对外解释的模型卡和事故响应流程；听证会上的证词口径很可能成为客户追问你的问题。</div>
+<div class="block"><span class="label">盯什么</span>Jeffries 的路线图是否形成正式法案文本，Pallone 的 CEO 听证会是否排期并公开证词。</div>
+<p class="src"><a href="https://wallstreetcn.com/articles/3788521" target="_blank" rel="noopener">华尔街见闻 ↗</a></p>
 </article>
-<div class="action"><span class="label">今天能动的一步</span>拉研发给下一个代理功能加三个字段：谁授权、做了什么、怎么撤回。</div>
+<div class="action"><span class="label">今天能动的一步</span>把团队JD里的“大模型经验”改成“agent任务拆解、工具调用、人工确认”。</div>
 <footer>
 每天自动更新。内容由 AI 从公开新闻源筛选整理，事实以原文链接为准。
 </footer>
