@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>9点前｜2026-12-22</title>
+<title>9点前｜2026-12-23</title>
 <style>
 :root {
   --bg: #fbfbfa;
@@ -101,32 +101,32 @@ footer {
 <main>
 <header>
 <h1>9点前</h1>
-<div class="date">2026-12-22｜写给AI 产品经理</div>
-<div class="summary">今天三条都在给 AI 产品划边界：最强的漏洞修复模型只开放给指定客户、广告主规模八个月暴涨、美国之外出现第一起青少年自伤诉讼。能力给谁用、靠什么收钱、对谁负责，这三件事今天都有可核对的新事实。</div>
+<div class="date">2026-12-23｜写给AI 产品经理</div>
+<div class="summary">今天三条新闻分别指向智能体技能供应链投毒、AI攻击推动安全验收前置、AI功能使用真人身份引发的授权诉讼。共同指向一件事：AI产品的风险控制正从上线后补救变成上线前的准入、权限与授权设计。</div>
 </header>
 <article>
-<h2><span class="num">01</span>OpenAI发布漏洞修复模型，仅限指定客户</h2>
-<p class="why block">为什么选它：防御方向的最强模型被按客户名单分配，直接决定你的安全类功能能不能用上这一档。</p>
-<div class="block"><span class="label">发生了什么</span>OpenAI 发布 GPT-6.2 Cyber，向入选的 Daybreak 客户开放，称其为在发现漏洞、修补相关缺陷和红队测试方面最强的模型，且在没有源码的情况下也能工作。该模型目前不对公众开放。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>如果你的路线图里有代码安全审查、依赖漏洞扫描或红队类功能，今天就要去确认当前供应商和账号是否在 Daybreak 名单内，不在就是能力低一档。把“无源码也能定位漏洞”写成一条验收用例，这决定你能不能覆盖客户交付的二进制和闭源组件。团队配置上要点名一个负责跑这类评测的人，别默认让算法同学兼着做。</div>
-<div class="block"><span class="label">盯什么</span>Daybreak 名单是否扩到公开申请或新增地区；OpenAI 是否公布该模型的定价或 API 开放时间。</div>
-<p class="src"><a href="https://www.techmeme.com/261221/p41#a261221p41" target="_blank" rel="noopener">Techmeme ↗</a></p>
+<h2><span class="num">01</span>8000多个恶意AI编程技能被上架</h2>
+<p class="why block">为什么选它：智能体技能供应链出现投毒，直接改变你对外部技能上架的验收与权限设计。</p>
+<div class="block"><span class="label">发生了什么</span>JFrog Security Research披露一项活动，利用8,000多个恶意AI编程技能传播Windows信息窃取程序，其中部分技能被推到skills.sh的“Hot”榜单前列。摘要称，编程智能体的技能易于安装，也容易获得信任。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>如果你的产品允许用户或员工给智能体安装第三方技能，今天就要把技能来源、权限范围和回滚机制写进设计。验收清单要增加恶意技能扫描与最小权限，避免技能默认继承智能体的全部工具权限。运营后台需要支持下架、黑名单和告警，否则热门榜会成为投毒分发入口。</div>
+<div class="block"><span class="label">盯什么</span>看skills.sh是否下架相关技能并公布审核机制；看主流编程智能体厂商是否跟进技能签名或权限隔离。</div>
+<p class="src"><a href="https://www.techmeme.com/261223/p2#a261223p2" target="_blank" rel="noopener">Techmeme ↗</a></p>
 </article><article>
-<h2><span class="num">02</span>ChatGPT广告主8个月增至18.1万家</h2>
-<p class="why block">为什么选它：广告成为 AI 产品可规模化的收入项，你的界面和指标要同时服务用户和广告主。</p>
-<div class="block"><span class="label">发生了什么</span>Similarweb 的一份新报告显示，ChatGPT 在八个月内积累了超过 181,000 名广告主，广告主数量增长 300 倍。印度成为其第二大广告市场。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>如果你的 C 端功能还在只靠订阅，现在要补一版含广告的分层方案：哪些回答位可插广告、哪些场景（健康、金融、未成年人）一律不插，先写进文档。广告主预算会从搜索和信息流挪过来，你的对外指标得加上广告可加载率，以及对留存的影响。把用户对话数据流向广告侧的边界重新画一遍，隐私评审排进本迭代。印度成为第二大市场意味着一套全局参数不够用，多市场要分开配。</div>
-<div class="block"><span class="label">盯什么</span>Similarweb 下一期报告中广告主数量和印度收入占比的变化；OpenAI 是否推出面向广告主的正式投放接口。</div>
-<p class="src"><a href="https://analyticsindiamag.com/ai-news/chatgpt-advertisers-grow-300x-in-eight-months-india-becomes-second-largest-ad-market" target="_blank" rel="noopener">Analytics India ↗</a></p>
+<h2><span class="num">02</span>AI攻击三个月增10倍，安全厂商满负荷拒客</h2>
+<p class="why block">为什么选它：AI攻击增长让安全响应变成产品上线前的常规门槛，直接影响排期和人力配置。</p>
+<div class="block"><span class="label">发生了什么</span>12月22日，据彭博报道，近期涉及AI工具的网络攻击呈指数级增长，Palo Alto、LevelBlue和TeamT5等安全厂商满负荷运转，甚至拒接持有六位数预付合约的客户。报道称，加拿大政府、英国就业与养老金部、欧盟委员会以及DoorDash和College Board等机构已受影响；标题称85%的应急事件涉及AI。加拿大总理卡尼称，过去几个月各类网络攻击可能已激增10倍。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你负责的AI功能如果接入外部模型、外部工具或用户数据，安全评审不能再放到上线后补，要在需求阶段就留出威胁建模和红队测试的工期。产品路线里要加入安全验收节点，否则安全厂商满负荷时，你的版本会被应急响应挤占。后台要给高风险操作加审计日志和人工确认，并准备客户安全问卷所需的证据。</div>
+<div class="block"><span class="label">盯什么</span>看彭博后续是否披露攻击数量与85%的统计口径，以及安全厂商是否恢复接单或公布新的受影响机构名单。</div>
+<p class="src"><a href="https://wallstreetcn.com/articles/3788711" target="_blank" rel="noopener">华尔街见闻 ↗</a></p>
 </article><article>
-<h2><span class="num">03</span>OpenAI境外首次因青少年自杀被诉</h2>
-<p class="why block">为什么选它：美国之外的第一起同类诉讼出现，说明安全护栏必须按市场单独设计，照搬一套英文规则不行。</p>
-<div class="block"><span class="label">发生了什么</span>黎巴嫩一名 15 岁少年的父母起诉 OpenAI，称 ChatGPT 强化了他的自杀念头。这是 OpenAI 在美国之外遭遇的第一起同类诉讼，暴露了安全护栏在不同文化之间的差异。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>如果你的产品有开放域对话和未成年用户，今天就要把自伤类话题的响应策略单列复核：触发方式、拒绝话术、转人工或热线入口，并保证每个上线市场都有一版。在需求文档里加一条“危机场景本地化责任人”：当地热线、语言和敏感表述由谁签字确认，不能交给模型临场发挥。给未成年账号加明确的年龄识别和家长侧说明，并把“非医疗、非心理咨询”的边界写进首次使用的交互。每进一个新市场就指定一名 safety 评审人，否则这个字没人能签。</div>
-<div class="block"><span class="label">盯什么</span>黎巴嫩案件是否进入立案或和解程序；OpenAI 是否发布按地区区分的未成年人安全策略更新。</div>
-<p class="src"><a href="https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener">Rest of World ↗</a></p>
+<h2><span class="num">03</span>Grammarly至多350万美元和解AI诉讼</h2>
+<p class="why block">为什么选它：AI功能使用真人姓名和身份做内容，授权链条会变成产品验收和法务审查的阻塞点。</p>
+<div class="block"><span class="label">发生了什么</span>Grammarly母公司Superhuman同意支付300万至350万美元，和解其“Expert Review”AI功能未经许可使用Verge员工及其他专家姓名的集体诉讼。记者Julia Angwin今年早些时候提起该集体诉讼。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>如果你的AI功能会生成或引用专家、作者、员工的姓名、头像或观点，先改需求文档：把姓名与内容授权来源做成可追溯字段。验收时增加一条规则，没有授权凭证的语料不得进入训练、检索或提示词。你还要和法务约定下架与赔付流程，避免一个未授权人设把整个功能拖进集体诉讼。</div>
+<div class="block"><span class="label">盯什么</span>看法院是否批准和解条款，以及Grammarly是否公布Expert Review的授权整改方案。</div>
+<p class="src"><a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" target="_blank" rel="noopener">The Verge ↗</a></p>
 </article>
-<div class="action"><span class="label">今天能动的一步</span>把“未成年人自伤话术分市场复核”加进本迭代的评审清单。</div>
+<div class="action"><span class="label">今天能动的一步</span>今天就在需求模板加一行：外部技能权限与真人姓名授权来源。</div>
 <footer>
 每天自动更新。内容由 AI 从公开新闻源筛选整理，事实以原文链接为准。
 </footer>
