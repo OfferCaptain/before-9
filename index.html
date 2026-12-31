@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>9点前｜2026-12-30</title>
+<title>9点前｜2026-12-31</title>
 <style>
 :root {
   --bg: #fbfbfa;
@@ -101,32 +101,32 @@ footer {
 <main>
 <header>
 <h1>9点前</h1>
-<div class="date">2026-12-30｜写给AI 产品经理</div>
-<div class="summary">今天三条分别指向 AI 团队的交付岗位变贵、模型 API 的数据留存假设被改写、以及多代理协作开始影响产出与成本。它们的共同点是：AI 产品的路线不再只由模型能力决定，还由谁来交付、数据怎么留、代理怎么分工决定。</div>
+<div class="date">2026-12-31｜写给AI 产品经理</div>
+<div class="summary">今天三条都指向 AI 产品的交付边界正在被重新划定：验收环节可以由 Agent 替代人工，企业数据的零留存承诺出现例外，语音 Agent 也必须接受用户随时中止通话。你的路线和团队配置需要同时补上验收方式、数据留存和交互边界三套规则。</div>
 </header>
 <article>
-<h2><span class="num">01</span>前线部署工程师成热门岗却难招</h2>
-<p class="why block">为什么选它：它直接指向你团队里谁去贴近客户做 AI 功能落地，以及招聘预算和周期会怎么变。</p>
-<div class="block"><span class="label">发生了什么</span>报道称，2026 年 Forward Deployed Engineer 成为热门招聘岗位。该岗位人才供给有限，印度 IT 公司与创业公司招人的成本偏高。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你排下季度团队编制时，不能默认用普通后端或解决方案架构师补上前线交付角色；如果产品需要驻场调优模型和客户流程，招聘周期和外部成本要单列。你手上的 AI 功能要提前拆出“标准产品能力”和“客户现场定制”的边界，否则路线图会被交付需求拖走。准备一份两种配置的对比：招 FDE，还是让现有产品经理和工程师轮岗驻场，并明确谁负责客户验收。</div>
-<div class="block"><span class="label">盯什么</span>看印度 IT 公司下一季度财报或招聘页是否新增 FDE 岗位；看头部 AI 公司是否把 FDE 写进产品交付团队介绍。</div>
-<p class="src"><a href="https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder" target="_blank" rel="noopener">Analytics India ↗</a></p>
+<h2><span class="num">01</span>Eternal用AI Agent替代QA验收</h2>
+<p class="why block">为什么选它：它直接改的是 QA 岗位的配置和应用验收方式，而不只是测试工具效率。</p>
+<div class="block"><span class="label">发生了什么</span>Eternal 为 Zomato、Blinkit 应用构建了名为 Aspida 的 AI Agent，用它替代 QA 团队做应用检查。它由三部分组成，其中两项是与 App 交互的 AI Agent，以及记录屏幕和导航路径的记忆层。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你的验收清单不能再只写人工回归和测试覆盖率，要拆成 Agent 能执行的页面、导航路径和异常状态检查项。团队配置上，你要提前界定 QA 是转为编写验收规则、复核 Agent 结果，还是被缩减，并把这项写进下一轮人力规划。你负责的功能要把关键流程整理成机器可读的路径清单，否则 Agent 无法替代人工检查。</div>
+<div class="block"><span class="label">盯什么</span>看 Eternal 是否公布 Aspida 覆盖的应用检查范围，以及 QA 团队规模是否随之调整。</div>
+<p class="src"><a href="https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team" target="_blank" rel="noopener">Analytics India ↗</a></p>
 </article><article>
-<h2><span class="num">02</span>Opus 5.6 API默认保留数据30天</h2>
-<p class="why block">为什么选它：它改变企业客户对零留存承诺的判断，直接影响你能否把该模型接进有合规要求的业务。</p>
-<div class="block"><span class="label">发生了什么</span>据 The Information 报道，Anthropic 现在默认将 Opus 5.6 API 的使用数据保留 30 天。此前 Anthropic 曾广泛提供 Opus 的零数据留存，这一变化引发部分公司反弹。Anthropic 还因最新模型引入的限制受到部分用户批评。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你在设计接入 Opus 5.6 的 AI 功能时，不能沿用“默认零留存”的旧假设，要在隐私政策、客户合同和数据处理清单里写清 30 天留存。面向金融、医疗等客户的产品，需要准备不留存选项或替代模型路径，否则销售会在安全评审被卡住。你还要让研发把日志字段和留存开关做成可配置，并明确哪些请求走第三方 API、哪些走自有环境。提前找法务确认数据保留条款，别等客户问起来才补。</div>
-<div class="block"><span class="label">盯什么</span>看 Anthropic 是否发布正式的留存政策说明或提供可关闭留存的企业选项；看已有企业客户是否公开抱怨或迁移。</div>
-<p class="src"><a href="https://www.techmeme.com/261229/p24#a261229p24" target="_blank" rel="noopener">Techmeme ↗</a></p>
+<h2><span class="num">02</span>Opus 5.6 企业数据默认留 30 天</h2>
+<p class="why block">为什么选它：企业级 AI 功能的零留存卖点出现例外，合同、隐私说明和部署方案都要跟着改。</p>
+<div class="block"><span class="label">发生了什么</span>Anthropic 现在默认保留 Claude Opus 5.6 的提示和响应 30 天，即便企业客户签有零数据保留协议。Anthropic 称需要这些数据来防范定向越狱、国家支持的间谍活动和数据勒索。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>如果你的企业版功能接了 Opus 5.6，产品就不能再默认承诺零留存；隐私说明、数据保留设置和客户安全问卷答案都要改成保留 30 天的口径。你要先梳理哪些客户、哪些数据场景必须走零留存，再准备替代模型或关闭相关能力的兜底方案。销售和法务的交付条款也要同步改写，否则签约承诺会和实际保留行为冲突。</div>
+<div class="block"><span class="label">盯什么</span>看 Anthropic 是否发布正式的数据保留条款，以及是否把 30 天留存扩展到其他 Claude 模型。</div>
+<p class="src"><a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/" target="_blank" rel="noopener">The Decoder ↗</a></p>
 </article><article>
-<h2><span class="num">03</span>微软测试：无主管AI编码代理通过率更高</h2>
-<p class="why block">为什么选它：它给出可验证的数字，说明团队里“谁管 AI 代理”会改变研发产出和成本结构。</p>
-<div class="block"><span class="label">发生了什么</span>微软研究人员让 AI 编码代理在没有主管的情况下协作，采用名为 SMAT 的方法，任何代理发现缺口就能招募队友。使用 GPT-6.2 Sol 时，灵活团队平均通过 73% 的测试，固定团队为 64%。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你如果正在用多代理做编码或需求实现，下一步要测的不是再加一个“主管代理”，而是让代理按缺口自行组队，并和固定分工比通过率。团队配置上，原先给代理分配主管、调度和逐层审批的人力，可以转去做任务验收、权限边界和失败回滚。你手上的 AI 功能要记录每次组队、工具调用和测试结果，否则无法判断 73% 对 64% 的差异在你的任务上是否成立。先拿一个内部编码任务做 A/B，把测试通过率、耗时和 token 成本一起记下来。</div>
-<div class="block"><span class="label">盯什么</span>看微软是否发布 SMAT 的完整论文、代码或产品化功能；看其他厂商的编码代理是否跟进“代理自主组队”模式。</div>
-<p class="src"><a href="https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/" target="_blank" rel="noopener">The Decoder ↗</a></p>
+<h2><span class="num">03</span>韩国允许公务员挂断 AI 代理来电</h2>
+<p class="why block">为什么选它：语音 Agent 出现了明确的“可被随时挂断”监管边界，且使用量在快速增长。</p>
+<div class="block"><span class="label">发生了什么</span>韩国发布紧急指南，给予政府雇员自行决定挂断 AI 代理来电的裁量权。不到两个月内，每周使用其中一款此类应用的人数增长约 50 倍，达到约 117 万。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>若你的语音 Agent 面向韩国政府或类似公共部门客户，通话被随时挂断要当成正常路径，而不是异常。你需要在流程里加入挂断后的意图记录、回拨或转人工入口，并把完成率指标拆出“被挂断”原因。产品说明和销售材料要写明用户可中止通话，避免把挂断当失败后设计自动重拨。</div>
+<div class="block"><span class="label">盯什么</span>看韩国是否把紧急指南转成正式规则，以及其他国家或公共部门采购是否加入“可挂断 AI 代理”条款。</div>
+<p class="src"><a href="https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/" target="_blank" rel="noopener">The Decoder ↗</a></p>
 </article>
-<div class="action"><span class="label">今天能动的一步</span>查一遍Opus 5.6接入配置，确认默认留存和关闭选项。</div>
+<div class="action"><span class="label">今天能动的一步</span>给现有需求模板加三项：数据留存天数、用户中止权、Agent 验收项。</div>
 <footer>
 每天自动更新。内容由 AI 从公开新闻源筛选整理，事实以原文链接为准。
 </footer>
