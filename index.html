@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>9点前｜2026-12-31</title>
+<title>9点前｜2027-01-01</title>
 <style>
 :root {
   --bg: #fbfbfa;
@@ -101,32 +101,32 @@ footer {
 <main>
 <header>
 <h1>9点前</h1>
-<div class="date">2026-12-31｜写给AI 产品经理</div>
-<div class="summary">今天三条都指向 AI 产品的交付边界正在被重新划定：验收环节可以由 Agent 替代人工，企业数据的零留存承诺出现例外，语音 Agent 也必须接受用户随时中止通话。你的路线和团队配置需要同时补上验收方式、数据留存和交互边界三套规则。</div>
+<div class="date">2027-01-01｜写给AI 产品经理</div>
+<div class="summary">今天这三条共同指向一件事：AI 功能要同时算清组织责任、数据去向和调用单价。你的产品路线与团队配置，正从“模型效果”转向“谁负责、数据在哪、成本多少”这三笔账。</div>
 </header>
 <article>
-<h2><span class="num">01</span>Eternal用AI Agent替代QA验收</h2>
-<p class="why block">为什么选它：它直接改的是 QA 岗位的配置和应用验收方式，而不只是测试工具效率。</p>
-<div class="block"><span class="label">发生了什么</span>Eternal 为 Zomato、Blinkit 应用构建了名为 Aspida 的 AI Agent，用它替代 QA 团队做应用检查。它由三部分组成，其中两项是与 App 交互的 AI Agent，以及记录屏幕和导航路径的记忆层。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>你的验收清单不能再只写人工回归和测试覆盖率，要拆成 Agent 能执行的页面、导航路径和异常状态检查项。团队配置上，你要提前界定 QA 是转为编写验收规则、复核 Agent 结果，还是被缩减，并把这项写进下一轮人力规划。你负责的功能要把关键流程整理成机器可读的路径清单，否则 Agent 无法替代人工检查。</div>
-<div class="block"><span class="label">盯什么</span>看 Eternal 是否公布 Aspida 覆盖的应用检查范围，以及 QA 团队规模是否随之调整。</div>
-<p class="src"><a href="https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team" target="_blank" rel="noopener">Analytics India ↗</a></p>
+<h2><span class="num">01</span>腾讯全员信要求所有业务站上AI前线</h2>
+<p class="why block">为什么选它：这是把AI写进全员行动口径的组织信号，直接决定你团队的汇报方式和排期内容。</p>
+<div class="block"><span class="label">发生了什么</span>腾讯发出全员信，要求所有业务站上AI前线，并提出重启创业。极客公园在当日新闻汇总中报道了这封全员信，摘要未给出具体业务清单和时间表。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你手上的AI功能排期可能被要求重新表述为“业务站上AI前线”的抓手，而不是单点功能。你需要准备一页说明：哪些功能本季度用AI重做、哪些只做提效、各自对应什么业务指标。汇报口径也要从“模型效果”改成“业务指标加AI使用率”。如果团队还没设AI接口人，今天先把人选定下来。</div>
+<div class="block"><span class="label">盯什么</span>看腾讯是否公开全员信全文或各业务线AI目标；看其他大厂是否跟进类似的全体动员。</div>
+<p class="src"><a href="http://www.geekpark.net/news/376244" target="_blank" rel="noopener">极客公园 ↗</a></p>
 </article><article>
-<h2><span class="num">02</span>Opus 5.6 企业数据默认留 30 天</h2>
-<p class="why block">为什么选它：企业级 AI 功能的零留存卖点出现例外，合同、隐私说明和部署方案都要跟着改。</p>
-<div class="block"><span class="label">发生了什么</span>Anthropic 现在默认保留 Claude Opus 5.6 的提示和响应 30 天，即便企业客户签有零数据保留协议。Anthropic 称需要这些数据来防范定向越狱、国家支持的间谍活动和数据勒索。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>如果你的企业版功能接了 Opus 5.6，产品就不能再默认承诺零留存；隐私说明、数据保留设置和客户安全问卷答案都要改成保留 30 天的口径。你要先梳理哪些客户、哪些数据场景必须走零留存，再准备替代模型或关闭相关能力的兜底方案。销售和法务的交付条款也要同步改写，否则签约承诺会和实际保留行为冲突。</div>
-<div class="block"><span class="label">盯什么</span>看 Anthropic 是否发布正式的数据保留条款，以及是否把 30 天留存扩展到其他 Claude 模型。</div>
-<p class="src"><a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/" target="_blank" rel="noopener">The Decoder ↗</a></p>
+<h2><span class="num">02</span>OpenAI承认Codex关闭分析仍上传代码</h2>
+<p class="why block">为什么选它：AI开发工具的数据边界出了实测问题，会直接改你选工具和做验收的流程。</p>
+<div class="block"><span class="label">发生了什么</span>OpenAI表示，6月起的一个bug导致Codex应用在分析功能关闭时仍把本地代码变更发送到服务器。OpenAI已禁用相关功能。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你要在AI工具供应商准入表里加一项：关闭分析后是否仍上传数据，并要求对方给出可验证说明。你手上的AI编码或协作功能要补一条用户可见说明，写清哪些内容会离开本地。内部试用时让工程师用测试仓库实测一次上传行为，而不是只看文档。涉及代码的采购合同里，补上数据删除时限条款。</div>
+<div class="block"><span class="label">盯什么</span>看OpenAI是否发布完整故障说明和受影响用户范围；看其他AI编码工具是否做同类自查。</div>
+<p class="src"><a href="https://www.techmeme.com/261231/p16#a261231p16" target="_blank" rel="noopener">Techmeme ↗</a></p>
 </article><article>
-<h2><span class="num">03</span>韩国允许公务员挂断 AI 代理来电</h2>
-<p class="why block">为什么选它：语音 Agent 出现了明确的“可被随时挂断”监管边界，且使用量在快速增长。</p>
-<div class="block"><span class="label">发生了什么</span>韩国发布紧急指南，给予政府雇员自行决定挂断 AI 代理来电的裁量权。不到两个月内，每周使用其中一款此类应用的人数增长约 50 倍，达到约 117 万。</div>
-<div class="block key"><span class="label">跟你有什么关系</span>若你的语音 Agent 面向韩国政府或类似公共部门客户，通话被随时挂断要当成正常路径，而不是异常。你需要在流程里加入挂断后的意图记录、回拨或转人工入口，并把完成率指标拆出“被挂断”原因。产品说明和销售材料要写明用户可中止通话，避免把挂断当失败后设计自动重拨。</div>
-<div class="block"><span class="label">盯什么</span>看韩国是否把紧急指南转成正式规则，以及其他国家或公共部门采购是否加入“可挂断 AI 代理”条款。</div>
-<p class="src"><a href="https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/" target="_blank" rel="noopener">The Decoder ↗</a></p>
+<h2><span class="num">03</span>Grok 5测试版公布按token价格</h2>
+<p class="why block">为什么选它：旗舰模型给出了明确的token单价和beta折扣，是你可以直接拿来做成本测算的新锚点。</p>
+<div class="block"><span class="label">发生了什么</span>SpaceX向Ultra订阅用户和受邀测试者开放Grok 5测试版。定价为每百万输入token 2美元、每百万输出token 6美元，beta期间打五折。</div>
+<div class="block key"><span class="label">跟你有什么关系</span>你手上的AI功能报价表要按这两个单价重算单次调用成本，长输出场景优先算。产品需求里要写清模型可切换，避免绑定单一供应商价格。给业务方的定价方案里补一列“供应商单价变化时的调价触发点”。正在评估但没跑过用量测算的功能，先用这两个数字做上限估算。</div>
+<div class="block"><span class="label">盯什么</span>看OpenAI、Anthropic是否调整同级模型价格；看Grok 5 beta结束后的正式价是否维持五折以外的水平。</div>
+<p class="src"><a href="https://www.techmeme.com/261231/p21#a261231p21" target="_blank" rel="noopener">Techmeme ↗</a></p>
 </article>
-<div class="action"><span class="label">今天能动的一步</span>给现有需求模板加三项：数据留存天数、用户中止权、Agent 验收项。</div>
+<div class="action"><span class="label">今天能动的一步</span>把 Codex 类工具的数据开关与上传日志截图，发给安全同事确认。</div>
 <footer>
 每天自动更新。内容由 AI 从公开新闻源筛选整理，事实以原文链接为准。
 </footer>
